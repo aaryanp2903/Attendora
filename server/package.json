@@ -1,0 +1,6 @@
+{
+  "name": "attendance-push-server",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "web-push": "^3.6.7" }
+}
